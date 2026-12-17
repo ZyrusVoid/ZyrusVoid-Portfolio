@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chanul Neththaru — IT undergraduate portfolio, projects, education and skills.">
+  <meta name="theme-color" content="#f8f8f6">
+  <title>Chanul Neththaru | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolioCSS.css">
+  <script src="portfolioJS.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <span class="brand-mark">ZV</span>
+        <span>ZyrusVoid.</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education &amp; Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch colour theme" title="Switch theme">☾</button>
+        <a class="nav-outline" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="nav-dark" href="#contact">Let's Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PORTFOLIO</p>
+        <h1>Chanul<br><em>Neththaru</em></h1>
+        <div class="role-frame">IT Undergraduate</div>
+        <p class="hero-description">Welcome to my digital space. I am an Information and Communication Technology undergraduate at the University of Vavuniya, developing my skills in software development, computer networking and information security. I enjoy turning ideas into practical digital solutions.</p>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#projects">View Projects</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-halo"></div>
+        <div class="portrait-ring">
+          <img src="assets/profile-photo.jpg" alt="Portrait of Chanul Neththaru">
+        </div>
+        <div class="float-note note-top">✦ Learning &amp; Building</div>
+        <div class="float-note note-bottom">Developing practical digital solutions</div>
+      </div>
+    </section>
+
+    <section class="section container about-section" id="about">
+      <div class="about-title">
+        <p class="eyebrow"><span></span> ABOUT ME</p>
+        <h2>Curious by nature.<br>Builder by <em>passion.</em></h2>
+      </div>
+      <div class="about-content">
+        <p>I am an Information and Communication Technology undergraduate at the University of Vavuniya. My interests include software development, computer networking, information security and user-centred technology.</p>
+        <p>I enjoy learning how systems work, designing useful applications and solving practical problems through technology. My academic and personal projects help me strengthen my technical knowledge while improving my teamwork, communication and problem-solving skills.</p>
+        <ul class="about-points">
+          <li>Building practical applications through academic projects</li>
+          <li>Developing knowledge in networking and cybersecurity</li>
+          <li>Learning modern web technologies and system design</li>
+          <li>Improving through teamwork and continuous learning</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow"><span></span> MY BACKGROUND</p>
+          <h2>Education &amp; <em>Skills</em></h2>
+        </div>
+        <div class="education-grid">
+          <article class="info-card education-card">
+            <span class="card-kicker">01 / EDUCATION</span>
+            <h3>Undergraduate Studies</h3>
+            <p class="card-strong">Faculty of Technological Studies</p>
+            <p>University of Vavuniya</p>
+            <p class="muted">Bachelor's degree in Information and Communication Technology</p>
+            <div class="card-rule"></div>
+            <p class="card-strong">G.C.E. Advanced Level</p>
+            <p>Completed</p>
+            <p class="card-strong">G.C.E. Ordinary Level</p>
+            <p>Completed</p>
+          </article>
+          <article class="info-card">
+            <span class="card-kicker">02 / TECHNICAL SKILLS</span>
+            <h3>Tools &amp; Technologies</h3>
+            <div class="skill-list">
+              <span>Java</span><span>C#</span><span>HTML</span><span>CSS</span><span>SQL</span><span>Figma</span><span>Computer Networking</span><span>Web Development</span><span>Information Security</span>
+            </div>
+            <div class="card-rule"></div>
+            <h4>Certifications &amp; Courses</h4>
+            <p>Cisco Introduction to Cybersecurity — Completed</p>
+            <p>British Council English Course — Completed</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container projects-section" id="projects">
+      <div class="section-heading centered">
+        <p class="eyebrow"><span></span> SELECTED WORK</p>
+        <h2>Technical <em>Projects</em></h2>
+        <p class="section-intro">A selection of academic and personal projects where I explore ideas and build practical solutions.</p>
+      </div>
+
+      <article class="project-feature">
+        <div class="project-copy">
+          <span class="project-index">PROJECT 01</span>
+          <h3>Student &amp; Lecturer Course Enrolment System</h3>
+          <h4>THE PROBLEM</h4>
+          <p>Managing student records, lecturer information, courses and enrolments manually can lead to data inconsistencies, administrative delays and difficulties in retrieving academic information. A centralized system is needed to simplify and streamline these academic management activities.</p>
+          <h4>MY CONTRIBUTION</h4>
+          <p>Designed and developed a desktop application using C#, Windows Forms and SQL Server Local DB to manage student records, lecturer information, course details and student enrolments. Implemented database connectivity and CRUD operations to support efficient data entry, retrieval, updating and deletion.</p>
+          <div class="project-tags"><span>System Analysis</span><span>Database</span><span>Windows Forms</span><span> Visual Studio</span></div>
+          <div class="project-actions">
+            <a class="project-button" href="https://github.com/ZyrusVoid/Course-Management-System" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </div>
+        <div class="project-visual project-gallery visual-one">
+          <img src="assets/student-management.png" alt="Student Management System application screenshot">
+          <img src="assets/lecturer-management.jpg" alt="Lecturer Management System application screenshot">
+        </div>
+      </article>
+
+      <article class="project-feature reverse">
+        <div class="project-copy">
+          <span class="project-index">PROJECT 02</span>
+          <h3>Universal Smart Food Freshness Reminder Tag</h3>
+          <h4>THE PROBLEM</h4>
+          <p>People often forget how long food has been stored, leading to unnecessary food waste and potential health risks. Conventional food containers lack an integrated reminder mechanism to help users monitor food storage duration.</p>
+          <h4>MY CONTRIBUTION</h4>
+          <p>Designed an innovative, reusable clip-on smart tag concept that can be attached to various food containers, lunch boxes and storage bags. Proposed a color-coded LED reminder system using yellow and red indicators to communicate different food storage stages. The concept aims to improve food management, reduce waste and encourage timely consumption.</p>
+          <div class="project-tags"><span>Product Innovation</span><span>HCI Concept</span><span>Concept Development</span></div>
+          <div class="project-actions">
+            <a class="project-button" href="https://github.com/ZyrusVoid/Universal-Smart-Food-Freshness-Reminder-Tag" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </div>
+        <div class="project-visual project-single visual-two">
+          <img src="assets/food-freshness-pin.jpg" alt="Smart Food Freshness Pin product concept">
+        </div>
+      </article>
+
+      <article class="project-feature">
+        <div class="project-copy">
+          <span class="project-index">PROJECT 03</span>
+          <h3>MailGuard — Email Security Checker</h3>
+          <h4>THE PROBLEM</h4>
+          <p>Phishing emails often use deceptive language, suspicious links, urgent requests and fraudulent payment instructions to manipulate users into revealing sensitive information. Many users struggle to identify these warning signs, creating a need for a simple, accessible email security awareness tool.</p>
+          <h4>MY CONTRIBUTION</h4>
+          <p>Designed and developed a responsive, browser-based email security checker using HTML, CSS and JavaScript. Implemented rule-based analysis to identify common phishing indicators in sender details, subject lines and message content. The application generates an indicator score, explains detected warning signs and provides practical safety recommendations. All analysis is performed locally in the browser to protect user privacy.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Phishing Awareness</span></div>
+          <div class="project-actions">
+            <a class="project-button" href="https://github.com/ZyrusVoid/MailGuard-Email-Security-Checker" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            <a class="project-button light" href="https://zyrusvoid.github.io/MailGuard-Email-Security-Checker/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+          </div>
+        </div>
+        <div class="project-visual project-single visual-three">
+          <img src="assets/mailguard-screenshot.jpg" alt="MailGuard email phishing checker application screenshot">
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-soft" id="experience">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow"><span></span> BEYOND ACADEMICS</p>
+          <h2>Experience &amp; <em>Activities</em></h2>
+        </div>
+        <div class="experience-list">
+          <article><span>01</span><div><h3>Batch Representative</h3><p>Serving as a communication link between students and university staff, sharing important information and supporting batch coordination.</p></div></article>
+          <article><span>02</span><div><h3>Vice-Captain — University Badminton Team</h3><p>Supporting team coordination, encouraging teamwork and representing the university in sporting activities.</p></div></article>
+          <article><span>03</span><div><h3>Professional Development</h3><p>Completed the British Council English Course and Cisco Introduction to Cybersecurity course.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-banner">
+      <div class="container cv-inner">
+        <div><p class="eyebrow"><span></span> CURRICULUM VITAE</p><h2>Interested in my <em>journey?</em></h2><p>Explore my education, technical skills, projects and experience.</p></div>
+        <a class="button button-dark" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV ↗</a>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading centered">
+        <p class="eyebrow"><span></span> GET IN TOUCH</p>
+        <h2>Let's <em>Connect.</em></h2>
+        <p class="section-intro">I am open to learning opportunities, collaboration and conversations about technology.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:chanulneththaru.dev@gmail.com"><span>Email</span><b>chanulneththaru.dev@gmail.com ↗</b></a>
+        <a href="https://www.linkedin.com/in/chanul-neththaru-708917456/" target="_blank" rel="noopener"><span>LinkedIn</span><b>Connect on LinkedIn ↗</b></a>
+        <a href="https://github.com/ZyrusVoid" target="_blank" rel="noopener"><span>GitHub</span><b>View GitHub Profile ↗</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">ZV</span><span>CHANUL NETHTHARU</span></a><p>Designed &amp; built by Chanul. © <span id="year"></span></p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
