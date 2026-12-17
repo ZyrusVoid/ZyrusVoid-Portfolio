@@ -1,3 +1,4 @@
+
 # Chanul Neththaru — Professional Portfolio
 
 ## About
@@ -6,7 +7,6 @@ This is my personal portfolio website, developed as part of the System Analysis 
 
 The website presents my education, technical skills, projects, extracurricular activities and professional contact information.
 
-Live Demo - https://zyrusvoid.github.io/ZyrusVoid-Portfolio/
 ## Technologies Used
 
 - HTML5
@@ -15,10 +15,10 @@ Live Demo - https://zyrusvoid.github.io/ZyrusVoid-Portfolio/
 - Google Fonts
 - GitHub
 
+## Folder Structure
 
-## Folder structure
-
-ChanulNeththaru-Portfolio/
+```text
+ZyrusVoid-Portfolio/
 │
 ├── index.html
 ├── portfolioCSS.css
@@ -32,8 +32,7 @@ ChanulNeththaru-Portfolio/
     ├── lecturer-management.jpg
     ├── food-freshness-pin.jpg
     └── mailguard-screenshot.jpg
-
-
+```
 
 ## Features
 
